@@ -46,8 +46,8 @@ Desenvolvedor Full Stack atuando na **arquitetura, desenvolvimento e sustentaç�
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ElevateIA-guilherme&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ElevateIA-guilherme&layout=compact&theme=dark" alt="Linguagens mais usadas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=guilhermexaviernunes16&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermexaviernunes16&layout=compact&theme=dark" alt="Linguagens mais usadas" />
 </div>
 
 ---
